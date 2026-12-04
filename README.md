@@ -25,7 +25,7 @@ It is my first project with KiCad, it may sometimes look not so good and weird.
 - The card also works with an S3 Vision964 (86C964). In that case use
   964V_ROM.zip instead of 968V_ROM.zip. With the 968 ROM the text-mode
   cursor is displaced and colours are wrong (e.g. the EPA logo).
-- 964 variant only: Not yet tested with Windows 3.1 and Windows 9x.
+- 964 variant only: Not yet tested with  Windows 9x. (Win  3.1 tested )
 - 964 variant only: 964V_ROM.zip contains two ROMs, with MCLK at 60 MHz
   and at 56 MHz. Both were stable in my tests, but please check carefully
   for occasional glitches in VGA mode 13h (320x200x8). The original
