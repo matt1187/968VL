@@ -38,8 +38,8 @@ It is my first project with KiCad, it may sometimes look not so good and weird.
 
 # Bill of Materials
 - [**please read file "note_MK_968VL_002.txt"**(also valid for 968-003) ](https://github.com/matt1187/968VL/blob/main/gerber/note_MK_968VL_002.txt)
+ -[config resistor picture(for all variant)](https://github.com/matt1187/968VL/blob/main/gerber/config_resistor.JPG)
 - [**968VL-002**]
-- [config resistor picture](https://github.com/matt1187/968VL/blob/main/gerber/config_resistor.JPG)
 - [bom csv file Rev 002 ](https://github.com/matt1187/968VL/blob/main/gerber/968_002.csv)
 - [gerber files Rev 002 ](https://github.com/matt1187/968VL/blob/main/gerber/968_002_gerber.zip)
 - [drawing of slot bracket rev 000-002 (not for 003) ](https://github.com/matt1187/968VL/blob/main/mechanical/bracket_968VL_01.pdf)
