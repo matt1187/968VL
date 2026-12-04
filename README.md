@@ -37,7 +37,7 @@ It is my first project with KiCad, it may sometimes look not so good and weird.
 
 
 # Bill of Materials
-- [**please read file "note_MK_968VL_002.txt"**(also valid for 968-002) ](https://github.com/matt1187/968VL/blob/main/gerber/note_MK_968VL_002.txt)
+- [**please read file "note_MK_968VL_002.txt"**(also valid for 968-003) ](https://github.com/matt1187/968VL/blob/main/gerber/note_MK_968VL_002.txt)
 - [**968VL-002**]
 - [config resistor picture](https://github.com/matt1187/968VL/blob/main/gerber/config_resistor.JPG)
 - [bom csv file Rev 002 ](https://github.com/matt1187/968VL/blob/main/gerber/968_002.csv)
